@@ -4,6 +4,10 @@
 **Student ID:** 25127518  
 **Course:** Computational Thinking - 25C04
 
+## Deployed application
+
+Streamlit Community Cloud: https://myapptraveller.streamlit.app/
+
 ## Run locally
 
 Python 3.10 or 3.11 is recommended. From this directory:
@@ -21,15 +25,3 @@ streamlit run app.py
 python -m pip install pytest
 pytest -q
 ```
-
-## Deploy (not yet deployed)
-
-The app is suitable for a small local CPU demonstration. Free hosted environments can have tight memory limits; these models may exceed available memory or have slow cold starts. Do not claim a deployment URL until a real deployment succeeds.
-
-1. Push the project (excluding `.venv/`, caches, and secrets) to a GitHub repository.
-2. In Streamlit Community Cloud, create an app from that repository and select `app.py`.
-3. Use Python 3.10/3.11 and `requirements.txt`; check build logs and test all three tabs.
-4. If memory limits prevent loading, use a smaller compatible model or host inference separately; do not commit model files.
-5. Record the actual deployed URL in the notebook only after the app opens successfully.
-
-**Deployment status:** pending; no URL is claimed in this submission.

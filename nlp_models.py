@@ -126,7 +126,7 @@ def _extract_simple_slots(text: str) -> dict[str, list[str]]:
 def extract_entities(text: str) -> dict[str, Any]:
     """Return general NER spans plus heuristic date/budget hints."""
     text = _check_text(text, "a travel request")
-    raw = get_ner_pipeline()(text[:1800], truncation=True)
+    raw = get_ner_pipeline()(text[:1000])
     grouped: dict[str, list[str]] = {
         "locations": [], "people": [], "organizations": [], "other": []
     }
